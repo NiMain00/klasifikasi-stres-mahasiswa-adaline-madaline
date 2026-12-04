@@ -106,3 +106,10 @@ Waktu inferensi bergantung pada perangkat yang dipakai.
 4. Pilih **Runtime > Run all**.
 
 Proses lengkap dapat memakan waktu sekitar 40 menit atau lebih. Hasil berupa tabel (`.csv`, `.json`) dan grafik (`.png`) tersimpan di direktori kerja.
+
+### 5. Penulis
+
+- Nur Ilhamsyah B
+- Ahmad Fawsi Karim
+
+#
