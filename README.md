@@ -74,10 +74,10 @@ Waktu inferensi bergantung pada perangkat yang dipakai.
 
 ### Lokal
 
-1. Clone repositori (ganti `<username>` dengan akun GitHub Anda).
+1. Clone repositori.
 
    ```bash
-   git clone https://github.com/<username>/klasifikasi-stres-mahasiswa-adaline-madaline.git
+   git clone https://github.com/NiMain00/klasifikasi-stres-mahasiswa-adaline-madaline.git
    cd klasifikasi-stres-mahasiswa-adaline-madaline
    ```
 
